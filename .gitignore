@@ -1,0 +1,3 @@
+# Ignore OWASP Dependency Check database
+#dependency-check/data/
+#dependency-check/dependency-check/data/
